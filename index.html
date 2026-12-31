@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>For You, With All My Heart → 2027 💕</title>
+  <title>Lovey-Dovey 2027 💕</title>
   <style>
     * {
       margin: 0;
@@ -13,8 +13,11 @@
     }
 
     body {
-      background: radial-gradient(circle at bottom, #4c0519 0%, #2e0219 45%, #12000a 100%);
-      color: #fff1f2;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.55) 0%, transparent 45%),
+        radial-gradient(circle at 80% 75%, rgba(244, 114, 182, 0.45) 0%, transparent 50%),
+        linear-gradient(160deg, #ffe4ec 0%, #fbcfe8 48%, #f9a8d4 100%);
+      color: #500724;
       min-height: 100vh;
       overflow-x: hidden;
       display: flex;
@@ -39,15 +42,15 @@
       z-index: 2;
       max-width: 680px;
       width: 100%;
-      background: rgba(46, 2, 25, 0.72);
+      background: rgba(255, 255, 255, 0.78);
       backdrop-filter: blur(14px);
-      border: 1px solid rgba(251, 113, 133, 0.35);
-      border-radius: 26px;
-      padding: 2.5rem 2rem;
-      box-shadow: 0 0 55px rgba(244, 63, 94, 0.28);
+      border: 2px solid rgba(255, 255, 255, 0.9);
+      border-radius: 30px;
+      padding: 2.4rem 2rem;
+      box-shadow: 0 18px 45px rgba(219, 39, 119, 0.22);
       display: none;
       opacity: 0;
-      animation: fadeSlide 0.8s ease forwards;
+      animation: fadeSlide 0.75s ease forwards;
     }
 
     .card.active {
@@ -56,175 +59,231 @@
     }
 
     @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(25px) scale(0.97); }
+      from { opacity: 0; transform: translateY(22px) scale(0.97); }
       to { opacity: 1; transform: translateY(0) scale(1); }
     }
 
+    .badge {
+      display: inline-block;
+      background: #fce7f3;
+      color: #be185d;
+      border: 1px solid #f9a8d4;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.9rem;
+    }
+
     h1 {
-      font-size: 2.3rem;
-      margin-bottom: 0.75rem;
-      background: linear-gradient(90deg, #fbcfe8, #f472b6, #fb7185);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      font-size: 2.25rem;
+      margin-bottom: 0.7rem;
+      color: #9d174d;
     }
 
     p.lead {
-      font-size: 1.08rem;
-      color: #ffe4e6;
+      font-size: 1.06rem;
+      color: #831843;
       line-height: 1.65;
-      margin-bottom: 1.8rem;
+      margin-bottom: 1.6rem;
     }
 
-    /* Step 1: Romantic Journey Track */
-    .journey-track {
+    /* Step 1: Cute Road with Two Traveling Hearts */
+    .journey-scene {
       position: relative;
       width: 100%;
-      height: 64px;
-      margin: 2rem 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 0 10px;
+      margin: 2rem 0 2.2rem;
+      padding-top: 2.6rem;
     }
 
-    .track-line {
+    .year-labels {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.55rem;
+      padding: 0 4px;
+    }
+
+    .year-node {
+      background: #fff1f2;
+      border: 2px solid #f472b6;
+      color: #be185d;
+      font-weight: 700;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      box-shadow: 0 4px 12px rgba(244, 114, 182, 0.25);
+    }
+
+    .road {
+      position: relative;
+      width: 100%;
+      height: 54px;
+      background: #831843;
+      border-radius: 28px;
+      border: 4px solid #fff1f2;
+      box-shadow: 0 8px 20px rgba(157, 23, 77, 0.22);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+
+    .road-dashes {
       position: absolute;
-      left: 38px;
-      right: 38px;
+      left: 14px;
+      right: 14px;
       height: 4px;
-      background: rgba(255, 228, 230, 0.22);
+      background: repeating-linear-gradient(
+        to right,
+        rgba(255, 241, 242, 0.85) 0px,
+        rgba(255, 241, 242, 0.85) 16px,
+        transparent 16px,
+        transparent 30px
+      );
       border-radius: 2px;
       z-index: 1;
     }
 
-    .track-progress {
+    .road-progress {
       position: absolute;
-      left: 38px;
-      height: 4px;
+      left: 0;
+      top: 0;
+      bottom: 0;
       width: 0%;
-      background: linear-gradient(90deg, #fbcfe8, #ec4899, #f43f5e);
-      border-radius: 2px;
+      background: linear-gradient(90deg, rgba(244, 114, 182, 0.45), rgba(236, 72, 153, 0.6));
+      transition: width 2.6s ease-in-out;
       z-index: 2;
-      transition: width 2.2s ease-in-out;
     }
 
-    .year-node {
-      position: relative;
-      z-index: 3;
-      background: #2e0219;
-      border: 2px solid #f472b6;
-      color: #fbcfe8;
-      font-weight: bold;
-      padding: 0.4rem 0.9rem;
-      border-radius: 999px;
-      font-size: 0.95rem;
-    }
-
-    .traveler {
+    .two-hearts {
       position: absolute;
-      left: 32px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 1.9rem;
+      left: 14px;
+      top: 12px;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      font-size: 1.85rem;
       z-index: 4;
-      transition: left 2.2s ease-in-out;
+      transition: left 2.6s ease-in-out;
+      animation: bounceWalk 0.6s ease-in-out infinite alternate;
+      filter: drop-shadow(0 5px 8px rgba(157, 23, 77, 0.28));
+    }
+
+    @keyframes bounceWalk {
+      from { transform: translateY(0px); }
+      to { transform: translateY(-6px); }
+    }
+
+    .two-hearts .heart-1 {
+      display: inline-block;
+      transform: rotate(-10deg);
+    }
+
+    .two-hearts .heart-2 {
+      display: inline-block;
+      transform: rotate(10deg) translateY(-3px);
+      margin-left: -6px;
     }
 
     /* Step 2: Wishes Grid */
     .wishes-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
       gap: 1rem;
-      margin: 1.5rem 0 2rem;
+      margin: 1.4rem 0 2rem;
     }
 
     .wish-box {
-      background: rgba(255, 241, 242, 0.08);
-      border: 1px solid rgba(244, 114, 182, 0.35);
-      border-radius: 18px;
-      padding: 1.25rem;
+      background: #fff5f7;
+      border: 1.5px solid #fbcfe8;
+      border-radius: 20px;
+      padding: 1.2rem;
       text-align: left;
-      transition: transform 0.25s ease, background 0.25s ease;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .wish-box:hover {
       transform: translateY(-5px);
-      background: rgba(244, 114, 182, 0.16);
+      box-shadow: 0 10px 22px rgba(236, 72, 153, 0.16);
     }
 
     .wish-box .emoji {
-      font-size: 1.6rem;
-      margin-bottom: 0.4rem;
+      font-size: 1.55rem;
+      margin-bottom: 0.35rem;
       display: block;
     }
 
     .wish-box h3 {
-      font-size: 1.05rem;
-      color: #f9a8d4;
+      font-size: 1.03rem;
+      color: #be185d;
       margin-bottom: 0.3rem;
     }
 
     .wish-box p {
       font-size: 0.92rem;
-      color: #ffe4e6;
+      color: #6b2147;
       line-height: 1.55;
     }
 
-    /* Step 3: Emotional Thank You Letter */
+    /* Step 3: Emotional Letter */
     .letter-paper {
-      background: rgba(255, 241, 242, 0.09);
-      border: 1px solid rgba(251, 113, 133, 0.45);
-      border-radius: 18px;
+      background: #fffafa;
+      border: 1.5px solid #f9a8d4;
+      border-radius: 22px;
       padding: 1.8rem;
       text-align: left;
-      margin: 1.5rem 0 2rem;
+      margin: 1.4rem 0 2rem;
       line-height: 1.85;
-      color: #ffe4e6;
+      color: #500724;
       font-size: 1.01rem;
+      box-shadow: inset 0 0 0 4px rgba(252, 231, 243, 0.7);
     }
 
     .letter-paper p {
-      margin-bottom: 1.05rem;
+      margin-bottom: 1rem;
     }
 
     .letter-paper .signature {
       text-align: right;
-      font-weight: bold;
-      color: #f9a8d4;
-      font-size: 1.12rem;
-      margin-top: 1.3rem;
+      font-weight: 700;
+      color: #db2777;
+      font-size: 1.1rem;
+      margin-top: 1.2rem;
       margin-bottom: 0;
     }
 
-    /* Buttons */
     button {
-      background: linear-gradient(90deg, #ec4899, #f43f5e);
-      color: #fff;
+      background: linear-gradient(90deg, #f472b6, #ec4899);
+      color: #ffffff;
       border: none;
-      padding: 0.9rem 2.1rem;
-      font-size: 1.05rem;
-      font-weight: bold;
+      padding: 0.92rem 2.1rem;
+      font-size: 1.04rem;
+      font-weight: 700;
       border-radius: 999px;
       cursor: pointer;
       transition: transform 0.2s ease, box-shadow 0.2s ease;
-      box-shadow: 0 4px 22px rgba(244, 63, 94, 0.5);
+      box-shadow: 0 8px 22px rgba(236, 72, 153, 0.35);
     }
 
     button:hover {
       transform: scale(1.05);
-      box-shadow: 0 6px 30px rgba(244, 63, 94, 0.78);
+      box-shadow: 0 10px 28px rgba(236, 72, 153, 0.5);
     }
 
     button.secondary {
-      background: rgba(255, 228, 230, 0.14);
+      background: #fce7f3;
+      color: #9d174d;
+      border: 1.5px solid #f9a8d4;
       box-shadow: none;
       margin-left: 0.5rem;
     }
 
     @media (max-width: 520px) {
       h1 { font-size: 1.85rem; }
-      .card { padding: 1.8rem 1.25rem; }
+      .card { padding: 1.7rem 1.2rem; border-radius: 24px; }
       .letter-paper { padding: 1.25rem; font-size: 0.95rem; }
+      .two-hearts { font-size: 1.65rem; top: 18px; }
+      button.secondary { margin-left: 0; margin-top: 0.65rem; }
     }
   </style>
 </head>
@@ -232,128 +291,131 @@
 
   <canvas id="hearts-canvas"></canvas>
 
-  <!-- STEP 1: You & Me Travel Toward 2027 -->
+  <!-- STEP 1: Road Journey with Two Hearts Traveling Toward 2027 -->
   <section class="card active" id="step-1">
+    <div class="badge">🧸 2026 → 2027 • Just Us</div>
     <h1>You &amp; Me Toward 2027 💕</h1>
     <p class="lead">
-      Every year feels softer, warmer, and more meaningful when I get to walk through it with you.
-      Come take this little journey into 2027 with me.
+      Clingy hugs, soft giggles, warm hands, and a whole new road waiting for our two little hearts.
+      Let’s travel into 2027 together.
     </p>
 
-    <div class="journey-track">
-      <div class="year-node">2026</div>
-      <div class="track-line"></div>
-      <div class="track-progress" id="progress-bar"></div>
-      <div class="traveler" id="traveler">💗</div>
-      <div class="year-node">2027</div>
+    <div class="journey-scene">
+      <div class="two-hearts" id="traveler">
+        <span class="heart-1">💗</span>
+        <span class="heart-2">💖</span>
+      </div>
+
+      <div class="year-labels">
+        <div class="year-node">2026</div>
+        <div class="year-node">2027</div>
+      </div>
+
+      <div class="road">
+        <div class="road-progress" id="progress-bar"></div>
+        <div class="road-dashes"></div>
+      </div>
     </div>
 
-    <button id="start-btn" onclick="startJourney()">Walk With Me →</button>
+    <button id="start-btn" onclick="startJourney()">Travel Together →</button>
   </section>
 
-  <!-- STEP 2: So Many Wishes for 2027 -->
+  <!-- STEP 2: So Many Cute Wishes -->
   <section class="card" id="step-2">
-    <h1>My Wishes for You in 2027 🎀</h1>
-    <p class="lead">If I could wrap up every good thing in the world and hand it to you, this is what I’d choose:</p>
+    <div class="badge">🌸 Pocketful of Wishes</div>
+    <h1>Sweet Wishes for My Baby 🎀</h1>
+    <p class="lead">Every single one is tucked inside a pink bow just for you:</p>
 
     <div class="wishes-grid">
       <div class="wish-box">
-        <span class="emoji">💖</span>
-        <h3>Soft, Happy Days</h3>
-        <p>May 2027 be gentle with your heart and fill your days with the kind of smiles that stay long after the moment ends.</p>
+        <span class="emoji">🍓</span>
+        <h3>Sweetest Days</h3>
+        <p>May 2027 spoil you with soft mornings, cute surprises, and reasons to grin all day.</p>
+      </div>
+      <div class="wish-box">
+        <span class="emoji">🧸</span>
+        <h3>Endless Cuddles</h3>
+        <p>Warm comfort whenever you’re tired, quiet arms when you’re stressed, and zero lonely nights.</p>
       </div>
       <div class="wish-box">
         <span class="emoji">🌷</span>
-        <h3>Peace &amp; Warmth</h3>
-        <p>May you always feel safe, heard, and deeply loved — especially on the quiet days when life feels heavy.</p>
-      </div>
-      <div class="wish-box">
-        <span class="emoji">✨</span>
-        <h3>Every Dream Come True</h3>
-        <p>May every prayer you whisper and every goal you chase turn into something beautiful you’re so proud of.</p>
-      </div>
-      <div class="wish-box">
-        <span class="emoji">🫶</span>
-        <h3>Good Health &amp; Strength</h3>
-        <p>Wishing you endless energy, a calm mind, and people around you who truly value the kindness you give.</p>
+        <h3>Glowing Dreams</h3>
+        <p>May every wish you make come true a little faster and shine a little brighter.</p>
       </div>
       <div class="wish-box">
         <span class="emoji">💌</span>
-        <h3>Our Little Moments</h3>
-        <p>More late talks, unexpected laughs, favorite songs on repeat, and memories that make us smile years from now.</p>
+        <h3>Happy Heart</h3>
+        <p>Peace in your mind, softness in your days, and love that never runs out.</p>
+      </div>
+      <div class="wish-box">
+        <span class="emoji">🫧</span>
+        <h3>Silly Moments</h3>
+        <p>More voice notes, matching moods, inside jokes, and songs we keep on loop.</p>
       </div>
       <div class="wish-box">
         <span class="emoji">💞</span>
-        <h3>Always Us</h3>
-        <p>And above everything else, my biggest wish for 2027 is simply more time, more love, and more life right beside you.</p>
+        <h3>Forever Lovey-Dovey</h3>
+        <p>Still choosing each other, still holding hands, and still my favorite person in 2027.</p>
       </div>
     </div>
 
-    <button onclick="goToStep(3)">Read My Letter to You 💌</button>
+    <button onclick="goToStep(3)">Open My Letter 💌</button>
   </section>
 
   <!-- STEP 3: Emotional Thank You Letter -->
   <section class="card" id="step-3">
-    <h1>Thank You for Everything 💗</h1>
+    <div class="badge">💗 From My Heart</div>
+    <h1>Thank You, My Love 🌷</h1>
 
     <div class="letter-paper">
-      <p>My love,</p>
+      <p>My sweetest love,</p>
       <p>
-        Before 2026 ends, I just wanted to stop everything for a moment and tell you from the deepest part of my heart —
-        <strong>thank you for being you, and thank you for staying.</strong>
+        Before 2026 fades out, I just want to hold your face in my hands and say
+        <strong>thank you for loving me the way you do.</strong>
       </p>
       <p>
-        I don’t think you realize how much you mean to me. Thank you for the way you make ordinary days feel warm,
-        for the patience you have when I’m quiet or overwhelmed, and for all the small, unspoken ways you make me feel safe and cared for.
+        Thank you for every “reached safe?”, every patient reply, every time you made me laugh when I was about to cry,
+        and for turning ordinary days into my favorite memories.
       </p>
       <p>
-        Looking back at 2026, my favorite parts weren’t the big events — they were the simple moments with you.
-        Your voice, your laugh, the comfort of knowing you’re there. You turned my year into something I’ll always hold close.
+        I don’t need grand plans to feel lucky — just you, your voice, and knowing I’m yours.
+        Here’s to more kisses, more patience, more growing up, and more us in 2027.
       </p>
-      <p>
-        I don’t know every surprise 2027 will bring, and I don’t need to — as long as I get to walk into it holding your hand.
-        I love you, I’m so proud of you, and I’m endlessly grateful for you.
-        Happy New Year, baby. 💕
-      </p>
-      <p class="signature">— Yours, always &amp; completely 💗</p>
+      <p class="signature">— Your clingy, grateful baby 💕</p>
     </div>
 
-    <button onclick="burstHearts()">Send More Hearts 💕</button>
+    <button onclick="burstHearts()">Shower With Hearts 🎀</button>
     <button class="secondary" onclick="goToStep(1)">Replay</button>
   </section>
 
   <script>
-    // --- Step Navigation ---
     function startJourney() {
       const btn = document.getElementById("start-btn");
       btn.disabled = true;
-      btn.innerText = "Walking into 2027... 💕";
+      btn.innerText = "Traveling down our road... 💕";
 
       const traveler = document.getElementById("traveler");
       const progress = document.getElementById("progress-bar");
 
-      progress.style.width = "calc(100% - 76px)";
-      traveler.style.left = "calc(100% - 68px)";
+      progress.style.width = "100%";
+      traveler.style.left = "calc(100% - 78px)";
 
       setTimeout(() => {
         goToStep(2);
         burstHearts();
         btn.disabled = false;
-        btn.innerText = "Walk With Me →";
+        btn.innerText = "Travel Together →";
         progress.style.width = "0%";
-        traveler.style.left = "32px";
-      }, 2400);
+        traveler.style.left = "14px";
+      }, 2800);
     }
 
     function goToStep(stepNumber) {
       document.querySelectorAll(".card").forEach(card => card.classList.remove("active"));
       document.getElementById(`step-${stepNumber}`).classList.add("active");
-      if (stepNumber === 3) {
-        burstHearts();
-      }
+      if (stepNumber === 3) burstHearts();
     }
 
-    // --- Floating Pink Hearts Canvas ---
     const canvas = document.getElementById("hearts-canvas");
     const ctx = canvas.getContext("2d");
 
@@ -365,17 +427,17 @@
     resize();
 
     const hearts = [];
-    const heartColors = ["#f472b6", "#fb7185", "#f9a8d4", "#ec4899", "#fbcfe8"];
+    const colors = ["#ff4d8d", "#ff85b3", "#f472b6", "#fb7185", "#ffffff"];
 
     function spawnHeart(x, y, burst = false) {
       hearts.push({
         x: x ?? Math.random() * canvas.width,
-        y: y ?? canvas.height + 20,
-        size: burst ? Math.random() * 14 + 10 : Math.random() * 12 + 7,
-        vy: burst ? -(Math.random() * 3.5 + 1.8) : -(Math.random() * 1.4 + 0.6),
-        vx: burst ? (Math.random() - 0.5) * 4 : (Math.random() - 0.5) * 0.8,
-        alpha: 1,
-        color: heartColors[Math.floor(Math.random() * heartColors.length)],
+        y: y ?? canvas.height + 24,
+        size: burst ? Math.random() * 14 + 10 : Math.random() * 12 + 8,
+        vy: burst ? -(Math.random() * 3.4 + 1.6) : -(Math.random() * 1.3 + 0.55),
+        vx: burst ? (Math.random() - 0.5) * 4 : (Math.random() - 0.5) * 0.9,
+        alpha: 0.92,
+        color: colors[Math.floor(Math.random() * colors.length)],
         wobble: Math.random() * Math.PI * 2
       });
     }
@@ -385,12 +447,12 @@
       ctx.globalAlpha = alpha;
       ctx.translate(x, y);
       ctx.beginPath();
-      const topCurveHeight = size * 0.3;
-      ctx.moveTo(0, topCurveHeight);
-      ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, topCurveHeight);
-      ctx.bezierCurveTo(-size / 2, (size + topCurveHeight) / 2, 0, (size + topCurveHeight) / 1.35, 0, size);
-      ctx.bezierCurveTo(0, (size + topCurveHeight) / 1.35, size / 2, (size + topCurveHeight) / 2, size / 2, topCurveHeight);
-      ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, topCurveHeight);
+      const top = size * 0.3;
+      ctx.moveTo(0, top);
+      ctx.bezierCurveTo(0, 0, -size / 2, 0, -size / 2, top);
+      ctx.bezierCurveTo(-size / 2, (size + top) / 2, 0, (size + top) / 1.35, 0, size);
+      ctx.bezierCurveTo(0, (size + top) / 1.35, size / 2, (size + top) / 2, size / 2, top);
+      ctx.bezierCurveTo(size / 2, 0, 0, 0, 0, top);
       ctx.closePath();
       ctx.fillStyle = color;
       ctx.fill();
@@ -400,32 +462,29 @@
     function burstHearts() {
       const cx = canvas.width / 2;
       const cy = canvas.height / 2;
-      for (let i = 0; i < 32; i++) {
-        spawnHeart(cx + (Math.random() - 0.5) * 140, cy + (Math.random() - 0.5) * 60, true);
+      for (let i = 0; i < 34; i++) {
+        spawnHeart(cx + (Math.random() - 0.5) * 180, cy + (Math.random() - 0.5) * 90, true);
       }
     }
 
     function animate() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-
       for (let i = hearts.length - 1; i >= 0; i--) {
         const h = hearts[i];
-        h.wobble += 0.03;
-        h.x += h.vx + Math.sin(h.wobble) * 0.4;
+        h.wobble += 0.035;
+        h.x += h.vx + Math.sin(h.wobble) * 0.5;
         h.y += h.vy;
-        h.alpha -= 0.004;
-
+        h.alpha -= 0.0035;
         if (h.alpha <= 0 || h.y < -30) {
           hearts.splice(i, 1);
           continue;
         }
         drawHeart(h.x, h.y, h.size, h.color, h.alpha);
       }
-
       requestAnimationFrame(animate);
     }
 
-    setInterval(() => spawnHeart(), 260);
+    setInterval(() => spawnHeart(), 240);
     for (let i = 0; i < 18; i++) {
       spawnHeart(Math.random() * canvas.width, Math.random() * canvas.height);
     }
@@ -433,3 +492,4 @@
   </script>
 </body>
 </html>
+
